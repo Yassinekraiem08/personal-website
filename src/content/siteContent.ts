@@ -212,13 +212,12 @@ export const projectEntries: ProjectEntry[] = [
     startYear: 2026,
     kind: 'LLM analytics',
     description:
-      'LLM-powered analytics system that translates natural language into SQL, executes queries against relational data, and returns usable business insights.',
-    metrics: ['70% faster queries', 'Self-serve analytics', 'SQL validation'],
+      'QueryMind turns plain-English questions into SQL, validates each query and streams the result as a table or chart.',
+    metrics: ['Schema-aware SQL', 'Query validation', 'Automatic retries'],
     whyItMatters:
-      'Most analytics systems still depend on someone writing SQL by hand. This project turns natural language into structured database interaction without removing the rigor of relational systems.',
+      'A plausible chart can hide a bad join. QueryMind shows the SQL alongside the result so readers can check the tables and filters behind the answer.',
     codeLink: 'https://github.com/Yassinekraiem08/nl-to-sql-analytics-system',
-    demoLink: 'https://querymind-demo.vercel.app/',
-    tools: ['Python', 'SQLAlchemy', 'PostgreSQL', 'Pandas', 'Plotly', 'OpenAI API'],
+    tools: ['Python', 'FastAPI', 'SQLAlchemy', 'SQLite', 'React', 'TypeScript', 'Recharts'],
     mainImage: {
       src: '/text-to-sql-cover-v2.png',
       alt: 'Text-to-SQL Analytics System project cover',
@@ -229,20 +228,20 @@ export const projectEntries: ProjectEntry[] = [
       {
         type: 'paragraph',
         text:
-          'Text-to-SQL Analytics System is an LLM-powered analytics system that translates natural language questions into structured SQL queries, executes them against relational data, and returns usable business insights without requiring manual query writing.',
+          'Ask which products sold the most units and inspect the SQL, rows and chart together. QueryMind uses table relationships to help the model choose joins.',
       },
       {
         type: 'heading',
         level: 3,
-        text: 'Key results',
+        text: 'How it works',
       },
       {
         type: 'list',
         style: 'bullet',
         items: [
-          'Reduced SQL query turnaround time by approximately 70% for analytics-style questions.',
-          'Enabled self-serve access to structured data insights across real business-style query workflows.',
-          'Built a natural-language-to-database pipeline with query generation, execution, and result presentation.',
+          'Read the database schema and identify relationships between tables.',
+          'Validate generated SQL before execution and feed errors back into a retry.',
+          'Stream the query, results and chart to the browser.',
         ],
       },
       {
@@ -254,10 +253,10 @@ export const projectEntries: ProjectEntry[] = [
         type: 'list',
         style: 'bullet',
         items: [
-          'Built a natural language interface for generating SQL from user questions over structured relational data.',
-          'Added schema-aware prompting and query validation to improve correctness and reduce broken generations.',
-          'Designed the pipeline to execute generated SQL, return results, and support analytics-oriented workflows.',
-          'Focused on making database access more usable for non-technical users while preserving the structure of underlying data systems.',
+          'Built a React and TypeScript interface for asking questions and inspecting results.',
+          'Used SQLAlchemy to load database metadata for schema-aware prompts.',
+          'Implemented a FastAPI pipeline for SQL validation, execution and error recovery.',
+          'Added tests for failed queries and retry behavior.',
         ],
       },
       {
@@ -268,7 +267,7 @@ export const projectEntries: ProjectEntry[] = [
       {
         type: 'paragraph',
         text:
-          'Most analytics systems still depend on someone writing SQL by hand. This project turns natural language into structured database interaction, making data access faster and more usable without removing the rigor of relational systems.',
+          'The SQL makes it possible to check how the system counted, filtered and grouped records before relying on its answer.',
       },
     ],
   },
@@ -283,10 +282,10 @@ export const projectEntries: ProjectEntry[] = [
     startYear: 2026,
     kind: 'Retrieval systems',
     description:
-      'Production-grade retrieval-augmented generation system for grounded question answering over private documents with hybrid retrieval, reranking, inline citations, and confidence-aware responses.',
-    metrics: ['1,600+ chunks', '0.78 Precision@3', '76% lower rerank latency'],
+      'A document search system that combines keyword and vector retrieval, reranks passages and cites sources in its answers.',
+    metrics: ['50 evaluation questions', 'Hybrid search', 'Source citations'],
     whyItMatters:
-      'Most LLM demos answer confidently whether the evidence is strong or weak. This system makes retrieval quality visible and keeps answers tied to source material.',
+      'When should a system decline to answer? I measured how often a retrieval threshold rejected questions that the documents could actually answer.',
     codeLink: 'https://github.com/Yassinekraiem08/rag-decision-support-system',
     tools: [
       'Python',
@@ -307,20 +306,20 @@ export const projectEntries: ProjectEntry[] = [
       {
         type: 'paragraph',
         text:
-          'RAG Decision Support System is a production-grade retrieval-augmented generation system built for grounded question answering over private document collections, with hybrid retrieval, reranking, inline citations, and confidence-aware response generation.',
+          'I built a retrieval-augmented generation pipeline and tested how a similarity threshold affects which questions reach the language model.',
       },
       {
         type: 'heading',
         level: 3,
-        text: 'Key results',
+        text: 'Retrieval threshold evaluation',
       },
       {
         type: 'list',
         style: 'bullet',
         items: [
-          'Indexed more than 1,600 document chunks across uploaded knowledge sources for retrieval and citation-backed answers.',
-          'Reached approximately 0.78 Precision@3 in retrieval evaluation across diverse query types.',
-          'Reduced repeated-query latency with caching and parallel reranking, cutting rerank latency by about 76% and repeated-query latency by about 57%.',
+          'Evaluated 50 questions against a fixed document collection.',
+          'The threshold blocked 7 of 10 questions labeled unanswerable and 9 of 40 labeled answerable.',
+          'This evaluation measured filtering before answer generation. It did not assess whether a generated answer was factually correct.',
         ],
       },
       {
@@ -333,9 +332,9 @@ export const projectEntries: ProjectEntry[] = [
         style: 'bullet',
         items: [
           'Built an end-to-end RAG pipeline with document ingestion, chunking, embeddings, hybrid retrieval, and response generation.',
-          'Combined vector search, keyword retrieval, and cross-encoder reranking to improve answer relevance and grounding.',
-          'Implemented inline citation support, score filtering, and multi-factor confidence estimation to make outputs more trustworthy.',
-          'Designed an evaluation framework covering retrieval quality, groundedness, latency, and hallucination behavior across multiple query categories.',
+          'Combined keyword and pgvector search with parallel language model scoring of candidate passages.',
+          'Added inline citations, retrieval score filtering and confidence estimates.',
+          'Built evaluation scripts for retrieval quality, source support, latency and refusals.',
         ],
       },
       {
@@ -346,7 +345,7 @@ export const projectEntries: ProjectEntry[] = [
       {
         type: 'paragraph',
         text:
-          'Most LLM demos answer confidently whether the evidence is strong or weak. This system was built to make retrieval quality visible, reduce hallucinations, and produce answers that stay tied to source material.',
+          'Rejecting more questions can also hide useful answers. Tracking false refusals separately makes that tradeoff visible.',
       },
     ],
   },
@@ -361,10 +360,10 @@ export const projectEntries: ProjectEntry[] = [
     startYear: 2026,
     kind: 'AI automation',
     description:
-      'Production-grade multi-agent system that autonomously triages logs, tickets, and emails, executes API actions, and replans when conditions change.',
-    metrics: ['96.7% task success', '1.9s avg latency', 'Human escalation'],
+      'A FastAPI service that triages tickets, emails and logs, coordinates tool calls across Celery workers and escalates uncertain decisions for review.',
+    metrics: ['19/20 local runs completed', 'Retries', 'Human review'],
     whyItMatters:
-      'Most AI systems stop at summarization. This system is built to execute decisions end-to-end under uncertainty, closer to the reliability required for real operational leverage.',
+      'When a tool fails, the service can retry the step, revise its plan or escalate the case. A trace shows which path it took.',
     codeLink: 'https://github.com/Yassinekraiem08/ai-workflow-orchestrator',
     demoLink: 'https://ai-workflow-orchestrator.vercel.app/',
     tools: ['Python', 'FastAPI', 'Redis', 'Celery', 'PostgreSQL', 'Docker', 'AWS ECS'],
@@ -378,20 +377,20 @@ export const projectEntries: ProjectEntry[] = [
       {
         type: 'paragraph',
         text:
-          'AI Workflow Orchestrator is a production-grade multi-agent system built to autonomously triage logs, tickets, and emails, execute downstream actions through APIs, and dynamically replan when operating conditions change.',
+          'I built a service that classifies incoming requests, plans a sequence of tool calls and tracks execution across workers.',
       },
       {
         type: 'heading',
         level: 3,
-        text: 'Key results',
+        text: 'Local workflow evaluation',
       },
       {
         type: 'list',
         style: 'bullet',
         items: [
-          'Achieved 96.7% successful task completion across production-like scenarios.',
-          'Reduced manual incident triage effort through end-to-end automation.',
-          'Maintained approximately 1.9 seconds average response latency with distributed execution.',
+          'Tested seven logs, seven emails and six support tickets on a local Docker Compose stack.',
+          'Nineteen of the twenty workflows reached completed status within the timeout.',
+          'Completion measures whether the workflow finished. Verifying the selected action requires a separate correctness check.',
         ],
       },
       {
@@ -417,7 +416,7 @@ export const projectEntries: ProjectEntry[] = [
       {
         type: 'paragraph',
         text:
-          'Most AI systems stop at summarization. This system is built to execute decisions end-to-end under uncertainty, which is closer to the level of reliability and autonomy required for real operational leverage.',
+          'A run can finish and still choose the wrong action. Traces make it possible to inspect the decision and the tool calls behind it.',
       },
     ],
   },
@@ -432,13 +431,13 @@ export const projectEntries: ProjectEntry[] = [
     startYear: 2024,
     kind: 'Algorithm visualization',
     description:
-      'Interactive algorithm visualization platform for analyzing pathfinding behavior under dynamic obstacles, uncertain map conditions, and changing search constraints.',
-    metrics: ['A* / Dijkstra / BFS', '17% higher success', '7% runtime overhead'],
+      'Explore graph search on OpenStreetMap streets. I extended Jan Pánek’s visualizer with satellite imagery and an interactive 3D globe.',
+    metrics: ['Satellite imagery', '3D globe', 'Search playback'],
     whyItMatters:
-      'Most pathfinding demos show static shortest paths. This system makes algorithm behavior visible under changing conditions, closer to how real navigation works.',
+      'Try connecting Manhattan to Brooklyn. The destination may be close in a straight line, but the search has to find a bridge.',
     codeLink: 'https://github.com/Yassinekraiem08/Map-pathfinding-visualizer',
     demoLink: 'https://map-pathfinding-visualizer.vercel.app/',
-    tools: ['React.js', 'D3.js', 'Python', 'JavaScript', 'Git/GitHub'],
+    tools: ['React', 'JavaScript', 'MapLibre', 'deck.gl', 'react-globe.gl'],
     mainImage: {
       src: '/pathfinding-cover-v2.png',
       alt: 'Map Pathfinding Visualizer project cover',
@@ -449,20 +448,20 @@ export const projectEntries: ProjectEntry[] = [
       {
         type: 'paragraph',
         text:
-          'Map Pathfinding Visualizer is an interactive algorithm visualization platform for analyzing how pathfinding methods behave under dynamic obstacles, uncertain map conditions, and changing search constraints.',
+          'Pick a start and destination on a city map, watch the search explore nearby streets and replay the route from a different perspective.',
       },
       {
         type: 'heading',
         level: 3,
-        text: 'Key results',
+        text: 'Try the visualizer',
       },
       {
         type: 'list',
         style: 'bullet',
         items: [
-          'Implemented and visualized core search algorithms including A*, Dijkstra’s, and Breadth-First Search.',
-          'Simulated dynamic obstacles and stochastic sensor noise to study route stability under uncertainty.',
-          'Benchmarked heuristic inflation and replanning frequency, showing roughly 17% higher success under uncertainty with only about 7% runtime overhead.',
+          'Choose two points in the 2D map and run A*.',
+          'Keep the endpoints fixed and compare the streets explored by greedy and bidirectional search.',
+          'Replay the search over satellite imagery or inspect the route on the globe.',
         ],
       },
       {
@@ -474,10 +473,10 @@ export const projectEntries: ProjectEntry[] = [
         type: 'list',
         style: 'bullet',
         items: [
-          'Built an interactive map-based visualization environment for comparing shortest-path and graph-search algorithms in real time.',
-          'Added support for dynamic terrain changes, obstacle updates, and uncertainty-aware path replanning.',
-          'Designed experiments to evaluate how search behavior changes under different heuristic and replanning settings.',
-          'Used the system as a research-oriented tool for understanding safety, efficiency, and robustness tradeoffs in navigation.',
+          'Extended Jan Pánek’s open-source Pathfinding project, which provides the graph and search algorithms.',
+          'Added satellite imagery to the MapLibre basemap options.',
+          'Rendered start and end markers and animated route segments on a 3D globe with react-globe.gl.',
+          'Connected the 2D and 3D views to the same playback state.',
         ],
       },
       {
@@ -488,7 +487,7 @@ export const projectEntries: ProjectEntry[] = [
       {
         type: 'paragraph',
         text:
-          'Most pathfinding demos show static shortest paths. This system makes algorithm behavior visible under changing conditions, which is closer to how real navigation works in robotics and autonomous systems.',
+          'The explored streets show how the search found a crossing. My separate path-planning research at Alma College examined how replanning behaves under uncertainty.',
       },
     ],
   },
