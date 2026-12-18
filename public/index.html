@@ -124,16 +124,36 @@
           <details id="pathfinding" class="project">
             <summary>
               <span class="art pathfinding">
-                <img src="assets/pathfinding.svg" alt="" width="400" height="264">
+                <img src="assets/waypoint.webp" alt="" width="1440" height="900">
               </span>
               <span class="caption">
-                <strong>Pathfinding Visualizer</strong>
-                <span>Interactive graph algorithms</span>
+                <strong>Waypoint</strong>
+                <span>Graph Algorithms &amp; Visualization</span>
               </span>
             </summary>
             <div class="detail">
-              <p>Pick two points on a city map and watch different search algorithms navigate real street networks. Replay A* and greedy search to see how each explores the map and finds a route, in 2D or on a 3D globe.</p>
-              <div class="actions"><a href="https://map-pathfinding-visualizer.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a> <a href="https://github.com/Yassinekraiem08/Map-pathfinding-visualizer" target="_blank" rel="noopener noreferrer">View code <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a></div>
+              <p>Interactive 2D pathfinding platform that compares eight search algorithms across real-world street networks, with synchronized visualization, dynamic road closures and incremental route replanning.</p>
+              <ul class="metrics" aria-label="Project metrics">
+                <li>8 algorithms</li>
+                <li>142,788 graph vertices</li>
+                <li>1,000 benchmark routes</li>
+              </ul>
+              <div class="actions"><a href="https://map-pathfinding-visualizer.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a> <a href="https://github.com/Yassinekraiem08/Map-pathfinding-visualizer" target="_blank" rel="noopener noreferrer">View code <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a> <a href="https://map-pathfinding-visualizer.vercel.app/#benchmarks" target="_blank" rel="noopener noreferrer">Benchmark <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a></div>
+              <a class="map-preview" href="assets/waypoint.webp" target="_blank" rel="noopener noreferrer" aria-label="Open the full-size Waypoint map and controls in a new tab">
+                <img src="assets/waypoint.webp" width="1440" height="900" alt="Waypoint showing an A* route from City Hall to Brooklyn Heights, with controls to compare algorithms and close the Brooklyn Bridge.">
+              </a>
+              <h4>Why it matters</h4>
+              <p>What happens when the Brooklyn Bridge closes? Waypoint lets users compare how different algorithms respond to changing road networks. Run up to four side by side on any of six bundled city networks.</p>
+              <p>Across 1,000 reproducible benchmark routes, A* expanded a median of 81.1% fewer nodes than Dijkstra while matching the shortest distance every time.</p>
+              <p>A separate experiment evaluated D* Lite against fresh A* searches across 250 road closures. D* Lite repaired routes faster in 173 of 250 trials. Including initial planning time, it was faster in 124 of 250.</p>
+              <p class="test-note">The six networks contain 142,788 vertices and 157,769 edges. All 116 automated tests pass.</p>
+              <ul class="technologies" aria-label="Technologies">
+                <li>React</li>
+                <li>JavaScript</li>
+                <li>Canvas API</li>
+                <li>Web Workers</li>
+                <li>OpenStreetMap</li>
+              </ul>
             </div>
           </details>
           <details id="drone" class="project">
