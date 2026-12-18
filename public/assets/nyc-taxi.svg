@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="264" viewBox="0 0 400 264" fill="none">
+  <title>Yellow New York taxi over a street map</title>
+  <defs>
+    <radialGradient id="city" cy=".43" r=".77">
+      <stop stop-color="#424245"/><stop offset="1" stop-color="#191b20"/>
+    </radialGradient>
+    <pattern id="blocks" width="52" height="39" patternUnits="userSpaceOnUse">
+      <path d="M0 13H52M0 26H52" stroke="#b8b8ad" stroke-opacity=".16" stroke-width="1.5"/>
+      <path d="M0 39V0H52M52 0V39H0" stroke="#c9c6b7" stroke-opacity=".22" stroke-width="2.8"/>
+    </pattern>
+    <pattern id="checkers" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path d="M0 0h7v7H0zM7 7h7v7H7z" fill="#191916"/>
+    </pattern>
+    <linearGradient id="glass" x2=".6" y2="1">
+      <stop stop-color="#1a212b"/><stop offset=".46" stop-color="#405260"/><stop offset="1" stop-color="#101723"/>
+    </linearGradient>
+    <linearGradient id="cab" x2=".16" y2="1">
+      <stop stop-color="#ffeb73"/><stop offset=".3" stop-color="#ffcd12"/><stop offset=".68" stop-color="#ffb400"/><stop offset="1" stop-color="#dd7200"/>
+    </linearGradient>
+    <linearGradient id="hood" x2=".12" y2="1">
+      <stop stop-color="#fff394"/><stop offset=".25" stop-color="#ffdf32"/><stop offset="1" stop-color="#ffb000"/>
+    </linearGradient>
+    <linearGradient id="nose" x2="0" y2="1">
+      <stop stop-color="#ffca13"/><stop offset=".51" stop-color="#ff9900"/><stop offset="1" stop-color="#c25704"/>
+    </linearGradient>
+    <linearGradient id="chrome" x2="0" y2="1">
+      <stop stop-color="#fffde5"/><stop offset=".36" stop-color="#a6b6bd"/><stop offset=".5" stop-color="#454757"/><stop offset="1" stop-color="#0c1015"/>
+    </linearGradient>
+    <g id="wheel">
+      <ellipse cx="-9" cy="-1" rx="26" ry="34" fill="#090c12"/>
+      <ellipse rx="25" ry="34" fill="#1b1e24" stroke="#101116" stroke-width="2"/>
+      <ellipse rx="17.8" ry="24.5" fill="url(#chrome)" stroke="#0b0c11" stroke-width="3"/>
+      <ellipse rx="14" ry="20" fill="#222632"/>
+      <path d="m-1-18 3-1 2 13 8-1 1 4-8 5 4 12-3 3-6-11-6 11-3-2 4-13-8-4 1-5 8 1Z" fill="url(#chrome)"/>
+      <ellipse rx="5" ry="7" fill="#c9d4d4"/>
+      <ellipse rx="2.6" ry="4" fill="#444954"/>
+    </g>
+    <radialGradient id="bulb">
+      <stop stop-color="#fff"/><stop offset=".72" stop-color="#fffde3"/><stop offset="1" stop-color="#ffc452"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Midtown blocks, a diagonal avenue and the waterfront -->
+  <path fill="url(#city)" d="M0 0h400v264H0z"/>
+  <g transform="rotate(26 200 132) translate(-18 -5)">
+    <path fill="url(#blocks)" d="M-70-100H520V400H-70z"/>
+    <path d="M104-95V390M260-68V390M-70 39H530M-70 234H530" stroke="#e7dfc7" stroke-opacity=".17" stroke-width="3"/>
+    <path d="M60-40 103 54 120 104 184 222 220 313" stroke="#ffce60" stroke-width="3.5" opacity=".44"/>
+    <path d="M407-100V103l-8 9v42l-12 22v41l-22 45v53l-14 38M435 365V241l19-45v-84L469 95V-95" stroke="#161c22" stroke-width="28" opacity=".8"/>
+    <path d="M403-87V104l-8 9v42l-12 22v41l-22 45v53l-14 38" stroke="#d2e5ef" stroke-opacity=".27" stroke-width="3"/>
+    <path d="M-70 156H356l56-14 96 14" stroke="#ffdc91" stroke-opacity=".38" stroke-width="3"/>
+  </g>
+
+  <!-- Three-quarter view of a yellow cab -->
+  <ellipse cx="202" cy="194" rx="168" ry="30" transform="rotate(-6 202 194)" fill="#090b0e" opacity=".61"/>
+  <path d="m49 177 52-35 250-14-2 38-144 42-111-7Z" fill="#100f15"/>
+  <ellipse cx="86" cy="182" rx="30" ry="29" fill="#0b0e12"/>
+  <use href="#wheel" transform="translate(321 162) scale(.79)"/>
+  <use href="#wheel" transform="translate(213 187)"/>
+  <path d="M42 146Q51 124 113 104L151 68Q161 58 190 56Q233 52 266 59Q292 64 323 94L350 103Q360 106 360 120L359 151Q358 159 345 162C344 120 301 119 294 172L243 186C243 130 181 142 180 201L169 205 51 192Q41 187 42 169Z" fill="url(#cab)"/>
+  <path d="M115 106 154 68Q166 56 210 56Q254 55 270 61L246 68Z" fill="#ffe150"/>
+  <path d="M115 105 153 69Q158 62 176 63L245 68 211 116Z" fill="url(#glass)" stroke="#ffc016" stroke-width="4"/>
+  <path d="m124 103 34-32q4-5 18-5l25 1-40 38Z" fill="#ecf6fa" opacity=".14"/>
+  <path d="m178 109 40-41 12 1-40 41Z" fill="#dae5f4" opacity=".12"/>
+  <path d="m119 105 95 11 32-47-72-5" stroke="#18191b" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M224 113 252 71Q259 65 277 71L276 106Z" fill="url(#glass)" stroke="#171d23" stroke-width="3"/>
+  <path d="m283 73 9 4 24 20-33 7Z" fill="#18222c" stroke="#151921" stroke-width="3"/>
+  <path d="m257 71-28 39 17-2 25-38Z" fill="#d4eeff" opacity=".15"/>
+  <path d="m211 119 109-20 29 6-11 4-132 23-31 23Z" fill="#ffe66a"/>
+  <path d="m218 119 101-19M122 103l75 8" stroke="#fff4a3" stroke-width="2"/>
+  <path d="M46 141Q70 119 114 105L215 117Q191 130 170 157Z" fill="url(#hood)"/>
+  <path d="M57 139 106 116l59 5-56 23Z" fill="#ffe357"/>
+  <path d="m85 133 34-22 69 8" stroke="#fff2a2" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="m146 147 40-23 18-3-27 25Z" fill="#ffad00"/>
+  <path d="M42 146Q44 135 56 136L157 147Q178 147 177 166L174 199Q168 206 153 204L52 192Q42 190 41 177Z" fill="url(#nose)"/>
+  <path d="m40 154 4-10M74 149l60 7-6 20-54-6Z" fill="#18191d"/>
+  <path d="m77 155 53 6m-54 1 52 6" stroke="#555958" stroke-width="2"/>
+  <ellipse cx="58" cy="155" rx="12.5" ry="15" fill="url(#bulb)" stroke="#dc7811" stroke-width="3"/>
+  <circle cx="152" cy="165" r="17" fill="url(#bulb)" stroke="#db7712" stroke-width="3"/>
+  <path d="m41 172 124 13 16-3-3 11-14 3-122-13Z" fill="url(#chrome)" stroke="#17191e" stroke-width="2"/>
+  <path d="m48 173 109 12" stroke="#fbfce6" stroke-width="2.6"/>
+  <path d="m89 177 24 2-1 12-24-2Z" fill="#ffbd14" stroke="#3a2910" stroke-width="2"/>
+  <path d="M181 183Q193 138 225 148Q242 154 244 182L294 169Q301 127 321 130Q342 129 346 155" stroke="#ffc424" stroke-width="4.5"/>
+  <path d="M245 178 292 166" stroke="#9e4f0a" stroke-width="3"/>
+  <path d="m278 110-2 57m-52-50-2 28m93-38-2 20" stroke="#a96100" opacity=".7" stroke-width="1.8"/>
+  <path d="m266 120 7-1m28-5 8-1" stroke="#5f3e1b" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="m230 114-8 12-11-4 4-10Z" fill="#292621"/>
+  <path d="m347 113 13-2v17l-12 2Z" fill="#cd441b"/>
+  <path d="m214 123 5-10 10-1-3 10Z" fill="#ffc210"/>
+  <g transform="matrix(1 -.18 0 1 225 131)">
+    <path fill="url(#checkers)" d="M0 0h84v14H0z"/>
+  </g>
+  <g transform="translate(260 155) skewY(-10)">
+    <circle r="14.5" fill="#15181c"/>
+    <path d="M-9-7H9V-2H3V9H-3V-2H-9Z" fill="#ffcb14"/>
+  </g>
+  <!-- Illuminated roof sign -->
+  <path d="m177 61 5-19q1-4 6-4h43l9 21-9 7Z" fill="#e49708" stroke="#171714" stroke-width="3"/>
+  <path d="m178 61 5-19q1-3 6-3h33l6 23Z" fill="#fff0a1"/>
+  <path d="m178 62 53 2 8-4" stroke="#17191b" stroke-width="4"/>
+  <path d="M186 44h9v3h-3v10h-3V47h-3Zm9 13 4-13h4l3 13h-3l-.7-3H199l-1 3Zm4.5-6h2.4l-1-4Zm7-7h3.5l2.1 4 2.1-4h3.4l-3.9 6.4 4 6.6h-3.5l-2.2-4.2-2 4.2h-3.6l4-6.6Zm13 0h3v13h-3Z" fill="#17191b" fill-rule="evenodd"/>
+</svg>
