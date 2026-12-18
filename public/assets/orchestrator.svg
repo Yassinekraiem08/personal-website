@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" fill="none">
+<defs><linearGradient id="fire" x1=".5" y1="0" x2=".52" y2="1"><stop offset="0.000" stop-color="#ff4102"/><stop offset="0.250" stop-color="#ff650a"/><stop offset="0.500" stop-color="#ffad6b"/><stop offset="0.750" stop-color="#ff6420"/><stop offset="1.000" stop-color="#ef3200"/></linearGradient>
+<linearGradient id="rim" x1=".44" y1="0" x2=".55" y2="1"><stop offset="0.000" stop-color="#fff2bf"/><stop offset="0.333" stop-color="#ffb775"/><stop offset="0.667" stop-color="#fff5c7"/><stop offset="1.000" stop-color="#ff9047"/></linearGradient>
+<linearGradient id="shade" x1="0" y1="0" x2=".68" y2="1"><stop offset="0.000" stop-color="#ee3d00"/><stop offset="0.333" stop-color="#be2900"/><stop offset="0.667" stop-color="#ff5100"/><stop offset="1.000" stop-color="#a81a00"/></linearGradient>
+<linearGradient id="middle" x1=".31" y1="0" x2=".7" y2=".86"><stop offset="0.000" stop-color="#ff6710"/><stop offset="0.250" stop-color="#ff8b49"/><stop offset="0.500" stop-color="#ff4500"/><stop offset="0.750" stop-color="#ff6d24"/><stop offset="1.000" stop-color="#ff3800"/></linearGradient>
+<clipPath id="join"><path d="M0 -85H130V0H0Z"/></clipPath><clipPath id="weave"><path d="M-125 0H0V78H-125Z"/></clipPath></defs>
+<g transform="translate(200 130) rotate(-24)">
+<g ><rect x="-52.5" y="-43" width="103" height="98" rx="37" fill="none" stroke="url(#shade)" stroke-width="25" opacity="1"/>
+<rect x="-51.5" y="-49" width="103" height="98" rx="37" fill="none" stroke="url(#middle)" stroke-width="24" opacity="1"/>
+<rect x="-52.5" y="-50" width="103" height="98" rx="37" fill="none" stroke="url(#rim)" stroke-width="1.7" opacity="0.86"/>
+<rect x="-51.5" y="-51" width="103" height="98" rx="37" fill="none" stroke="url(#rim)" stroke-width="0.65" opacity="0.42"/>
+</g>
+<g ><rect x="-120" y="-52" width="96" height="116" rx="39" fill="none" stroke="url(#shade)" stroke-width="25" opacity="1"/>
+<rect x="-119" y="-58" width="96" height="116" rx="39" fill="none" stroke="url(#fire)" stroke-width="24" opacity="1"/>
+<rect x="-120" y="-59" width="96" height="116" rx="39" fill="none" stroke="url(#rim)" stroke-width="1.7" opacity="0.86"/>
+<rect x="-119" y="-60" width="96" height="116" rx="39" fill="none" stroke="url(#rim)" stroke-width="0.65" opacity="0.42"/>
+</g>
+<g ><rect x="22" y="-52" width="96" height="116" rx="39" fill="none" stroke="url(#shade)" stroke-width="25" opacity="1"/>
+<rect x="23" y="-58" width="96" height="116" rx="39" fill="none" stroke="url(#fire)" stroke-width="24" opacity="1"/>
+<rect x="22" y="-59" width="96" height="116" rx="39" fill="none" stroke="url(#rim)" stroke-width="1.7" opacity="0.86"/>
+<rect x="23" y="-60" width="96" height="116" rx="39" fill="none" stroke="url(#rim)" stroke-width="0.65" opacity="0.42"/>
+</g>
+<g clip-path="url(#join)"><rect x="-52.5" y="-43" width="103" height="98" rx="37" fill="none" stroke="url(#shade)" stroke-width="25" opacity="1"/>
+<rect x="-51.5" y="-49" width="103" height="98" rx="37" fill="none" stroke="url(#middle)" stroke-width="24" opacity="1"/>
+<rect x="-52.5" y="-50" width="103" height="98" rx="37" fill="none" stroke="url(#rim)" stroke-width="1.7" opacity="0.86"/>
+<rect x="-51.5" y="-51" width="103" height="98" rx="37" fill="none" stroke="url(#rim)" stroke-width="0.65" opacity="0.42"/>
+</g>
+<g clip-path="url(#weave)"><rect x="-52.5" y="-43" width="103" height="98" rx="37" fill="none" stroke="url(#shade)" stroke-width="25" opacity="1"/>
+<rect x="-51.5" y="-49" width="103" height="98" rx="37" fill="none" stroke="url(#middle)" stroke-width="24" opacity="1"/>
+<rect x="-52.5" y="-50" width="103" height="98" rx="37" fill="none" stroke="url(#rim)" stroke-width="1.7" opacity="0.86"/>
+<rect x="-51.5" y="-51" width="103" height="98" rx="37" fill="none" stroke="url(#rim)" stroke-width="0.65" opacity="0.42"/>
+</g>
+</g>
+</svg>

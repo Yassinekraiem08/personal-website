@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Yassine Kraiem</title>
+  <meta name="description" content="Projects, writing, and research by Yassine Kraiem, an AI and software engineer studying at Columbia University in New York.">
+  <meta property="og:title" content="Yassine Kraiem">
+  <meta property="og:description" content="Projects and writing on AI, software, and robotics.">
+  <link rel="canonical" href="https://yassinekraiem.com/">
+  <meta property="og:site_name" content="Yassine Kraiem">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yassinekraiem.com/">
+  <meta name="twitter:card" content="summary">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <script>
+    // Resolve saved preferences before the first paint. System appearance is handled by CSS.
+    try {
+      const theme = localStorage.getItem('yk.theme');
+      if (theme === 'dark' || theme === 'light') document.documentElement.dataset.theme = theme;
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <svg aria-hidden="true" width="0" height="0" style="position:absolute">
+    <symbol id="i-x" viewBox="0 0 24 24"><g transform="scale(.5)" stroke="none"><path
+    d="M37.802 6H43.936L30.536 21.316L46.3 42H33.956L24.29 29.478L13.334 42H7.196L21.528 25.618L6.4 6H19.058L27.796 17.444L37.802 6ZM35.648 38.332H39.048L17.21 9.476H13.562L35.648 38.332Z"
+    fill="currentColor"
+  /></g></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 5.8V12h4.5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.3"/><path d="m3 6 9 6.8L21 6"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5z M14 2v5h5 M8.5 11H15 M8.5 14.5H15"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><g transform="scale(.5)" stroke="none"><path fill-rule="evenodd" clip-rule="evenodd" d="M24.0432 0.179932C10.8147 0.179932 0.0876465 11.0878 0.0876465 24.5445C0.0876465 35.3096 6.95165 44.4426 16.4699 47.6643C17.6671 47.8899 18.1067 47.1358 18.1067 46.4922C18.1067 45.9112 18.0845 43.9919 18.0742 41.956C11.4097 43.4299 10.0034 39.0812 10.0034 39.0812C8.9137 36.265 7.34358 35.5161 7.34358 35.5161C5.17009 34.0039 7.50742 34.035 7.50742 34.035C9.91297 34.2065 11.1796 36.5458 11.1796 36.5458C13.3162 40.2707 16.7837 39.1938 18.1507 38.5712C18.3657 36.9969 18.9866 35.9212 19.6716 35.3132C14.3508 34.6971 8.7574 32.6079 8.7574 23.2719C8.7574 20.6118 9.6932 18.4383 11.2256 16.732C10.9769 16.1179 10.1569 13.6402 11.4577 10.2841C11.4577 10.2841 13.4693 9.62928 18.0472 12.7816C19.9581 12.2418 22.0074 11.971 24.0432 11.9618C26.0791 11.971 28.13 12.2418 30.0444 12.7816C34.6167 9.62928 36.6256 10.2841 36.6256 10.2841C37.9295 13.6402 37.1091 16.1179 36.8604 16.732C38.3964 18.4383 39.3259 20.6118 39.3259 23.2719C39.3259 32.6301 33.7218 34.6906 28.3874 35.2938C29.2467 36.0499 30.0123 37.5327 30.0123 39.8059C30.0123 43.0655 29.9845 45.6893 29.9845 46.4922C29.9845 47.1406 30.4157 47.9003 31.63 47.6611C41.1431 44.4357 47.9984 35.3059 47.9984 24.5445C47.9984 11.0878 37.273 0.179932 24.0432 0.179932Z" fill="currentColor"/></g></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.8 2.5h16.4a1.3 1.3 0 0 1 1.3 1.3v16.4a1.3 1.3 0 0 1-1.3 1.3H3.8a1.3 1.3 0 0 1-1.3-1.3V3.8a1.3 1.3 0 0 1 1.3-1.3ZM6.8 5a1.65 1.65 0 1 0 0 3.3 1.65 1.65 0 0 0 0-3.3ZM5.4 9.6v9h2.8v-9zm4.65 0v9h2.8v-4.45c0-1.35.38-2.3 1.78-2.3 1.32 0 1.48 1.03 1.48 2.37v4.38H19v-4.91c0-2.8-.88-4.31-3.41-4.31-1.4 0-2.32.74-2.78 1.5h-.04V9.6Z"/></symbol>
+    <symbol id="i-system" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path fill="currentColor" stroke="none" d="M12 3a9 9 0 1 1 0 18z"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M6 18 18 6M6.5 6H18v11.5"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V4m-7 7 7-7 7 7"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+  </svg>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <div class="layout">
+    <header class="profile">
+      <img class="portrait" src="assets/yassine.jpg" alt="Yassine Kraiem" width="88" height="88">
+      <div class="identity">
+        <h1>Yassine Kraiem</h1>
+      </div>
+      <p class="bio">I study AI at Columbia. I'm building software that could have solved some of the problems I learned the most from.</p>
+      <p class="location"><svg aria-hidden="true" class="icon"><use href="#i-clock"/></svg> New York, NY <span class="dot" hidden>·</span> <time id="clock"></time></p>
+      <div class="contacts">
+        <a href="Yassine_Kraiem_Resume.pdf" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon"><use href="#i-file"/></svg><span>Résumé</span></a>
+        <a href="mailto:yassine.kraiem@columbia.edu" ><svg aria-hidden="true" class="icon"><use href="#i-mail"/></svg><span>Email</span></a>
+        <a href="https://github.com/Yassinekraiem08" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon"><use href="#i-github"/></svg><span>GitHub</span></a>
+        <a href="https://www.linkedin.com/in/yassinekraiem/" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" class="icon"><use href="#i-linkedin"/></svg><span>LinkedIn</span></a>
+        <a class="x-profile" href="https://x.com/yassinekr2" target="_blank" rel="noopener noreferrer" aria-label="X, @yassinekr2"><svg aria-hidden="true" class="icon"><use href="#i-x"/></svg><span>@yassinekr2</span></a>
+      </div>
+    </header>
+    <main>
+      <div class="toolbar">
+        <nav aria-label="Sections">
+          <a href="#projects" aria-current="location">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#research">Research</a>
+          <a href="#writing">Writing</a>
+          <a href="#about">About</a>
+          <button type="button" id="contact-button" aria-haspopup="dialog" aria-controls="contact-dialog">Contact</button>
+        </nav>
+        <button id="theme-button" type="button" aria-label="Toggle light and dark mode"><svg aria-hidden="true" class="icon"><use href="#i-system"/></svg></button>
+      </div>
+      <section id="projects" aria-labelledby="projects-heading">
+        <h2 id="projects-heading" class="sr-only">Projects</h2>
+        <div class="project-list">
+          <details id="querymind" class="project">
+            <summary>
+              <span class="art querymind">
+                <img src="assets/querymind.svg" alt="" width="400" height="264">
+              </span>
+              <span class="caption">
+                <strong>QueryMind</strong><time datetime="2026">2026</time>
+                <span>Text to SQL</span>
+              </span>
+            </summary>
+            <div class="detail">
+              <p>Ask a question in plain English and see the SQL behind the answer. QueryMind checks the query, runs it against a PostgreSQL database, and plots the results.</p>
+              <div class="actions"><a href="https://querymind-demo.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a> <a href="https://github.com/Yassinekraiem08/nl-to-sql-analytics-system" target="_blank" rel="noopener noreferrer">View code <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a></div>
+            </div>
+          </details>
+          <details id="retrieval" class="project">
+            <summary>
+              <span class="art retrieval">
+                <img src="assets/retrieval.svg" alt="" width="400" height="264">
+              </span>
+              <span class="caption">
+                <strong>RAG Decision Support</strong><time datetime="2026">2026</time>
+                <span>Document retrieval</span>
+              </span>
+            </summary>
+            <div class="detail">
+              <p>Search a private document collection and trace each answer back to the passages that support it. The system combines keyword and vector search, then ranks the matches before generating a response.</p>
+              <div class="actions"><a href="https://github.com/Yassinekraiem08/rag-decision-support-system" target="_blank" rel="noopener noreferrer">View code <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a></div>
+            </div>
+          </details>
+          <details id="orchestrator" class="project">
+            <summary>
+              <span class="art orchestrator">
+                <img src="assets/orchestrator.svg" alt="" width="400" height="264">
+              </span>
+              <span class="caption">
+                <strong>AI Workflow Orchestrator</strong><time datetime="2026">2026</time>
+                <span>Agent workflows</span>
+              </span>
+            </summary>
+            <div class="detail">
+              <p>A team of software agents sorts incoming logs, emails, and tickets. It can take action through APIs, retry a failed step, or hand a case to a person.</p>
+              <div class="actions"><a href="https://ai-workflow-orchestrator.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a> <a href="https://github.com/Yassinekraiem08/ai-workflow-orchestrator" target="_blank" rel="noopener noreferrer">View code <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a></div>
+            </div>
+          </details>
+          <details id="pathfinding" class="project">
+            <summary>
+              <span class="art pathfinding">
+                <img src="assets/pathfinding.svg" alt="" width="400" height="264">
+              </span>
+              <span class="caption">
+                <strong>Pathfinding Visualizer</strong><time datetime="2024">2024</time>
+                <span>Interactive algorithms</span>
+              </span>
+            </summary>
+            <div class="detail">
+              <p>Put a roadblock on the map and watch A*, Dijkstra’s algorithm, and breadth-first search work around it. I built this visualizer to study when a route needs to change as new information comes in.</p>
+              <div class="actions"><a href="https://map-pathfinding-visualizer.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a> <a href="https://github.com/Yassinekraiem08/Map-pathfinding-visualizer" target="_blank" rel="noopener noreferrer">View code <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a></div>
+            </div>
+          </details>
+        </div>
+      </section>
+      <section id="experience" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Experience</h2>
+        <div class="entry">
+          <div class="entry-top"><h3>RecipeOne</h3><span>Jul 2025 – Jan 2026</span></div>
+          <p class="entry-info">Founder &amp; AI Software Engineer · Alma, MI</p>
+          <p>I built software for food service teams to plan menus, order ingredients, and track inventory across locations. The system converts units and calculates yields for more than 7,000 ingredient records.</p>
+        </div>
+        <div class="entry">
+          <div class="entry-top"><h3>ListFlowAI</h3><span>Oct 2023 – Apr 2025</span></div>
+          <p class="entry-info">Co-founder &amp; Software Engineer · Washington, D.C. · Remote</p>
+          <p>I built tools that turn emails, form submissions, and CRM exports into organized sales leads. More than 200 people used ListFlowAI to process over 5,000 leads.</p>
+        </div>
+        <div class="entry">
+          <div class="entry-top"><h3>EAT PRO JAPAN</h3><span>May – Aug 2024</span></div>
+          <p class="entry-info">Software Engineering Intern · Tokyo, Japan</p>
+          <p>I worked on the APIs and customer-facing features of a restaurant platform in Tokyo, alongside the product and engineering teams.</p>
+        </div>
+      </section>
+      <section id="research" aria-labelledby="research-heading">
+        <h2 id="research-heading">Research</h2>
+        <div class="entry">
+          <div class="entry-top"><h3>Human-aware robot navigation</h3><span>2025</span></div>
+          <p class="entry-info">Senior thesis · Alma College</p>
+          <p>How should a robot move when a person can change direction at any moment? My senior thesis explored how learned predictions can guide model predictive control around people.</p>
+          <div class="actions"><a href="senior-thesis.pdf" target="_blank" rel="noopener noreferrer">Read thesis <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a></div>
+        </div>
+        <div class="entry">
+          <div class="entry-top"><h3>Path planning under uncertainty</h3><span>2024 – 2025</span></div>
+          <p class="entry-info">Research assistant · Alma College</p>
+          <p>I worked with Dr. Andrew Thall to compare how often a path planner should recalculate its route. We measured the trade-offs between safety, efficiency, and reliability on changing maps.</p>
+          <div class="actions"><a href="pathfinding-poster-session.pdf" target="_blank" rel="noopener noreferrer">View poster <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a></div>
+        </div>
+        <div class="entry">
+          <div class="entry-top"><h3>Campus drone delivery</h3><span>2024</span></div>
+          <p class="entry-info">Simulation · Colorado State University</p>
+          <p>I simulated more than 1,000 delivery scenarios with changing weather and demand. Compared with the baseline in the simulation, the new routing and scheduling methods cut average delivery time by 18% and energy use by 12%.</p>
+        </div>
+        <section id="awards" aria-labelledby="awards-heading">
+          <h3 id="awards-heading">Awards &amp; honors</h3>
+          <ul>
+            <li><span>Ronald O. Kapp Honors Day Prize</span><span>2026</span></li>
+            <li><span>Outstanding Computer Science Research Award</span><span>2025</span></li>
+            <li><span>Departmental Honors in Computer Science</span><span>2025</span></li>
+            <li><span>Kinney Research Scholarship</span><span>2025</span></li>
+            <li><span>Outstanding Computer Science Student Award</span><span>2024–25</span></li>
+            <li><span>Posey Global Fellowship</span><span>2024</span></li>
+            <li><span>BPA 1st Place, Project Management and Leadership</span><span>2024</span></li>
+          </ul>
+        </section>
+      </section>
+      <section id="writing" aria-labelledby="writing-heading">
+        <h2 id="writing-heading">Writing</h2>
+        <details class="essay" id="self-consistency">
+          <summary>
+            <span class="entry-title">AI Gets Smarter When It Learns to Second-Guess Itself</span>
+            <span class="entry-info"><time datetime="2026-05-31">May 31, 2026</time> <span>·</span> 2 min read</span>
+            <span class="mark"><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg><svg aria-hidden="true" class="icon"><use href="#i-minus"/></svg></span>
+          </summary>
+          <article aria-label="AI Gets Smarter When It Learns to Second-Guess Itself">
+            <p>I recently read about a technique called <strong>self-consistency</strong>, and honestly, the idea is simple but powerful.</p>
+            <p>Usually, when we ask an AI model to solve a reasoning problem, it gives one chain of thought and lands on one final answer. But the problem is obvious: one reasoning path can be wrong. The model might make one small mistake early on, and then everything after that collapses.</p>
+            <p>Self-consistency changes the game by asking the model to generate multiple different reasoning paths instead of trusting the first one. Then, instead of picking one answer randomly, it looks at the final answers and chooses the one that appears most often.</p>
+            <p>In simple terms, the model is not just answering once. It is second-guessing itself.</p>
+            <p>That is what made this idea click for me. We are not retraining the model. We are not adding some massive new architecture. We are simply giving it room to think in multiple directions and then letting the strongest answer survive.</p>
+            <p>And somehow, that makes the model much more accurate.</p>
+            <p>What I find interesting is that this feels very human. When we are solving a hard problem, we usually do not trust the first thought that enters our mind. We check it. We try another path. We ask, “Wait, does this actually make sense?” Sometimes the answer becomes clearer only after comparing different ways of thinking.</p>
+            <p>That is what self-consistency is doing for AI.</p>
+            <p>It also made me think about something deeper. A model becomes more reliable when it does not depend on one fragile path. It becomes better when it explores different possibilities and finds agreement across them.</p>
+            <p>Maybe that is not just a lesson for AI.</p>
+            <p>Maybe humans need more self-consistency too.</p>
+            <p>Because sometimes the strongest answer does not come from thinking once with confidence. It comes from thinking several times with humility.</p>
+            <div class="actions">
+              <a href="https://medium.com/@yassinekraiem08/ai-gets-smarter-when-it-learns-to-second-guess-itself-4b08ea85e9c1" target="_blank" rel="noopener noreferrer">Original on Medium <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a>
+              <button type="button" class="collapse">Close essay <svg aria-hidden="true" class="icon"><use href="#i-up"/></svg></button>
+            </div>
+          </article>
+        </details>
+        <details class="essay" id="behind-chatbots">
+          <summary>
+            <span class="entry-title">The Real Magic Behind Chatbots Is Not Magic</span>
+            <span class="entry-info"><time datetime="2026-05-31">May 31, 2026</time> <span>·</span> 6 min read</span>
+            <span class="mark"><svg aria-hidden="true" class="icon"><use href="#i-plus"/></svg><svg aria-hidden="true" class="icon"><use href="#i-minus"/></svg></span>
+          </summary>
+          <article aria-label="The Real Magic Behind Chatbots Is Not Magic">
+            <p>I recently read <em>Large Language Models: A Survey</em>, and it helped me see today’s AI boom in a much clearer way. Chatbots like ChatGPT can feel like magic from the outside, but when you break them down, they are not magic at all. They are the result of decades of progress in language modeling, mathematical representation, neural architecture, data filtering, and alignment.</p>
+            <p>The story starts with early statistical language models. These systems were mostly limited to memorizing patterns from data. They worked almost like isolated islands: useful in narrow situations, but unable to deeply understand the relationships between words, ideas, and context.</p>
+            <p>Then came neural language models, which introduced a major shift. Instead of treating words as isolated symbols, they converted words into low-dimensional continuous vectors. In simple terms, this allowed AI systems to do math on human language. Words with similar meanings could now exist close to each other in a geometric space. That was a huge step toward measuring semantic similarity and understanding how concepts relate to one another.</p>
+            <p>After that came pretrained language models, or PLMs. This was another major leap. Models became more task-agnostic. Instead of being trained only for one specific task, they could learn from massive amounts of general, unlabeled text and then adapt to many different tasks later. This was the beginning of the modern AI era.</p>
+            <p>And now we are in the age of large language models.</p>
+            <p>What makes LLMs different is not just that they contain more information. It is scale. We moved from models with millions of parameters to models with billions, and eventually hundreds of billions, of parameters. Parameters are like the neural connections inside the model. As these models grew, something surprising started to happen: they began showing abilities they were never explicitly programmed to perform.</p>
+            <p>Researchers often describe three major emergent abilities: in-context learning, instruction following, and multi-step reasoning. In-context learning means the model can learn from examples inside the prompt without being retrained. Instruction following means it can understand and respond to human directions. Multi-step reasoning means it can break down problems and work through them step by step.</p>
+            <p>But scale alone was not enough. The real architectural breakthrough came in 2017 with the transformer.</p>
+            <p>The transformer introduced self-attention, a mechanism that allows the model to look at the whole context and decide which words matter most in relation to each other. Instead of processing language in a simple straight line, the model can dynamically weigh relationships between words across the entire input.</p>
+            <p>From the transformer, researchers built three major types of architectures.</p>
+            <p>The first is encoder-only models, like Google’s BERT. These models look at a sequence of text bidirectionally. They see the full picture at once. They are strong for tasks like classification, search, and understanding text.</p>
+            <p>The second is decoder-only models, like the GPT family from OpenAI. These models are autoregressive, meaning they generate text one token at a time by predicting what should come next based on what came before. This architecture became especially powerful for chatbots because conversation itself is forward-moving. When humans speak, we do not usually analyze an entire paragraph before saying the first word. We generate thoughts sequentially as we talk.</p>
+            <p>The third is encoder-decoder models, which combine both approaches. The encoder reads and understands the input, while the decoder generates the output.</p>
+            <p>In simple terms: encoders are strong for analysis, while decoders are strong for creation. That is why decoder-only models became dominant in the chatbot race. Their goal is not just to analyze language. Their goal is to generate open-ended, fluid, human-like responses.</p>
+            <p>The GPT family followed this path. GPT-1 and GPT-2 were more open in their release, while GPT-3 and GPT-4 became closed proprietary systems accessed mainly through APIs. These models showed increasingly advanced reasoning and professional-level language abilities.</p>
+            <p>But one of the most important lessons from the recent LLM era is that parameter count is not everything.</p>
+            <p>Meta’s LLaMA models showed that smaller, optimized models trained on high-quality data could compete surprisingly well with much larger systems. This challenged the idea that bigger always means better. A smaller, carefully trained model can sometimes outperform a larger, messier one.</p>
+            <p>Vicuna is another powerful example. Independent researchers fine-tuned an open-source LLaMA model using user conversations collected from the web, reportedly at a very low cost. The result was a model that reached a significant portion of ChatGPT-like conversational quality. That showed something important: the barrier to building capable chatbots was dropping fast.</p>
+            <p>But there is another lesson here: data quality matters deeply.</p>
+            <p>If a model is trained on messy, illogical, low-quality internet data, it will absorb that messiness. Clean data is not just a nice bonus. It is one of the pillars of strong model training. Some researchers have filtered out huge portions of raw data to keep only the highest-quality examples. That kind of filtering helps the model learn better syntax, logic, and reasoning patterns.</p>
+            <p>Another key piece of the puzzle is tokenization.</p>
+            <p>Tokenization is how AI digests text. Instead of reading language exactly like humans do, the model breaks text into smaller chunks called tokens. These tokens might be full words, parts of words, or even smaller units. Techniques like byte pair encoding and WordPiece help models recognize patterns inside language.</p>
+            <p>Think of it like LEGO pieces. The model does not need to memorize every possible word as a completely separate object. For example, in a word like “unbelievable,” it can recognize pieces like “un” and connect them to similar patterns in other words. This helps the model deal with rare words, new words, and even typos. Instead of crashing when it sees something unfamiliar, it can break the text into pieces it understands.</p>
+            <p>But even after all of this — scale, transformers, data, and tokenization — there is still one final step that turns raw mathematical prediction into a useful human conversation.</p>
+            <p>That step is alignment.</p>
+            <p>Alignment is the process of steering a model’s behavior toward being helpful, safe, and interactive. Without alignment, a chatbot could be chaotic, harmful, or simply unpleasant to use. The raw model is trained to predict language. Alignment teaches it how to respond in ways humans actually prefer.</p>
+            <p>One major alignment method is RLHF, or reinforcement learning from human feedback. This was a key part of early ChatGPT-style systems. Humans compare two model answers and choose which one they prefer. A reward model then learns from those preferences and helps guide the AI toward better responses.</p>
+            <p>Other methods have also emerged, such as Direct Preference Optimization and newer preference-based approaches. The core idea is the same: the model is not only learning language. It is learning behavior.</p>
+            <p>This is where the story becomes both exciting and dangerous.</p>
+            <p>The chatbot on your phone is not a black box miracle. It is the result of roughly 70 years of progress: mathematical mapping of language into geometric space, transformer architecture, self-attention, massive data filtering, tokenization, and alignment protocols that steer raw prediction into helpful interaction.</p>
+            <p>Understanding these mechanics matters because the barrier to building these systems is falling rapidly. The underlying models are becoming more accessible. Fine-tuning is becoming cheaper. Alignment tools are becoming easier to use.</p>
+            <p>That creates a new reality.</p>
+            <p>We are not only democratizing helpful chatbots. We are also democratizing the ability to build highly persuasive, mathematically optimized systems that can influence people at scale.</p>
+            <p>That is the part we need to think about seriously.</p>
+            <p>The danger is not just that more people can access powerful AI. The danger is that the steering wheel is becoming cheap enough for almost anyone to hold. And if someone uses that steering wheel with bad intentions, the same technology that makes a chatbot helpful can also make manipulation more precise, more scalable, and more convincing.</p>
+            <p>The magic was never magic.</p>
+            <p>It was engineering.</p>
+            <p>And now that engineering is becoming available to everyone.</p>
+            <h3>References</h3>
+            <p>[1] <a target="_blank" rel="noopener noreferrer" href="https://arxiv.org/pdf/2402.06196">Shervin Minaee, Tomas Mikolov, Narjes Nikzad, Meysam Chenaghlu, Richard Socher, Xavier Amatriain, Jianfeng Gao. Large Language Models: A Survey. arXiv:2402.06196, 2024.</a></p>
+            <div class="actions">
+              <a href="https://medium.com/@yassinekraiem08/the-real-magic-behind-chatbots-is-not-magic-dedd163f5e6f" target="_blank" rel="noopener noreferrer">Original on Medium <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a>
+              <button type="button" class="collapse">Close essay <svg aria-hidden="true" class="icon"><use href="#i-up"/></svg></button>
+            </div>
+          </article>
+        </details>
+      </section>
+      <section id="about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About</h2>
+        <div class="story">
+          <p>I'm interested in the relationship between technological progress and economic development. I find it curious how quickly we can advance the frontier of what is technically possible and how slowly those advances sometimes translate into improvements in people's everyday lives. I suspect we understand considerably more about how to invent new technologies than we do about creating the conditions under which they become broadly useful.</p>
+          <p>One of the things I enjoy about entrepreneurship is how frequently it forces you to confront the limitations of your own judgment. It's remarkably easy to become attached to an idea simply because you've invested time in it. I think there's a difficult balance between having enough conviction to pursue something others find unreasonable and enough intellectual honesty to recognize when they're right.</p>
+          <p>I spend a fair amount of time thinking about human potential and how poorly we seem to understand its development. I'm particularly interested in the extent to which ambition is learned, how people's expectations of themselves evolve, and why some environments consistently produce individuals who attempt unusually difficult things.</p>
+          <p>Artificial intelligence makes several of these questions more interesting. Much of the judgment I've developed as an engineer came from struggling through problems that I could now delegate to a model. I find myself simultaneously excited by the prospect of eliminating that friction and curious about what role it played in developing the very abilities that allow me to use these tools effectively.</p>
+        </div>
+      </section>
+      <footer><a href="mailto:yassine.kraiem@columbia.edu">yassine.kraiem@columbia.edu</a><a href="#top">Back to top <svg aria-hidden="true" class="icon"><use href="#i-up"/></svg></a></footer>
+    </main>
+  </div>
+  <dialog id="contact-dialog" aria-labelledby="contact-title">
+    <div class="contact-panel">
+      <div class="contact-heading">
+        <h2 id="contact-title">Let's Connect</h2>
+        <button id="contact-close" type="button" autofocus aria-label="Close contact"><svg aria-hidden="true" class="icon"><use href="#i-close"/></svg></button>
+      </div>
+      <div class="contact-copy">
+        <p>I'm always interested in hearing from people working on interesting problems, exploring new ideas, or building something they care about. Whether you'd like to exchange thoughts, collaborate, or simply say hello, I'd be happy to hear from you.</p>
+      </div>
+      <dl class="contact-details">
+        <div>
+          <dt>Email</dt>
+          <dd><a href="mailto:yassine.kraiem@columbia.edu">yassine.kraiem@columbia.edu</a></dd>
+        </div>
+        <div>
+          <dt>Find Me Online</dt>
+          <dd class="social-links">
+            <a href="https://github.com/Yassinekraiem08" target="_blank" rel="noopener noreferrer">GitHub <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a>
+            <a href="https://www.linkedin.com/in/yassinekraiem/" target="_blank" rel="noopener noreferrer">LinkedIn <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a>
+            <a href="https://x.com/yassinekr2" target="_blank" rel="noopener noreferrer">X <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a>
+            <a href="https://medium.com/@yassinekraiem08" target="_blank" rel="noopener noreferrer">Medium <svg aria-hidden="true" class="icon"><use href="#i-external"/></svg></a>
+          </dd>
+        </div>
+      </dl>
+    </div>
+  </dialog>
+</body>
+</html>

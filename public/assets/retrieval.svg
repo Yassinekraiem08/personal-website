@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" fill="none">
+<defs><linearGradient id="ink" x2=".95" y2=".3"><stop offset="0.000" stop-color="#151518"/><stop offset="0.500" stop-color="#040405"/><stop offset="1.000" stop-color="#26262a"/></linearGradient>
+<linearGradient id="leaf" x2=".5" y2="1"><stop offset="0.000" stop-color="#fffefa"/><stop offset="0.500" stop-color="#eeecea"/><stop offset="1.000" stop-color="#dcd9d5"/></linearGradient>
+<linearGradient id="tangerine" x2="1" y2=".3"><stop offset="0.000" stop-color="#ff7937"/><stop offset="0.500" stop-color="#ff510c"/><stop offset="1.000" stop-color="#e53b01"/></linearGradient>
+</defs>
+<g transform="matrix(0.95 0.175 0.82 -0.618 200 181)"><rect x="-70" y="-52" width="140" height="104" rx="4" fill="url(#ink)" stroke="#c2beb7" stroke-width="0.7"/></g>
+<g transform="matrix(0.9214285714285714 0.2207142857142857 0.8471428571428571 -0.608 200 174)"><rect x="-70" y="-52" width="140" height="104" rx="4" fill="url(#ink)" stroke="#c2beb7" stroke-width="0.7"/></g>
+<g transform="matrix(0.8928571428571428 0.2664285714285714 0.8742857142857142 -0.598 200 167)"><rect x="-70" y="-52" width="140" height="104" rx="4" fill="url(#ink)" stroke="#c2beb7" stroke-width="0.7"/></g>
+<g transform="matrix(0.8642857142857142 0.31214285714285717 0.9014285714285714 -0.588 200 160)"><rect x="-70" y="-52" width="140" height="104" rx="4" fill="url(#ink)" stroke="#c2beb7" stroke-width="0.7"/></g>
+<g transform="matrix(0.8357142857142856 0.3578571428571429 0.9285714285714285 -0.578 200 153)"><rect x="-70" y="-52" width="140" height="104" rx="4" fill="url(#ink)" stroke="#c2beb7" stroke-width="0.7"/></g>
+<g transform="matrix(0.807142857142857 0.4035714285714286 0.9557142857142857 -0.568 200 146)"><rect x="-70" y="-52" width="140" height="104" rx="4" fill="url(#ink)" stroke="#c2beb7" stroke-width="0.7"/></g>
+<g transform="matrix(0.7785714285714285 0.4492857142857143 0.9828571428571428 -0.5579999999999999 200 139)"><rect x="-70" y="-52" width="140" height="104" rx="4" fill="url(#ink)" stroke="#c2beb7" stroke-width="0.7"/></g>
+<g transform="matrix(0.75 0.495 1.01 -0.548 200 132)"><rect x="-70" y="-52" width="140" height="104" rx="4" fill="url(#ink)" stroke="#c2beb7" stroke-width="0.7"/></g>
+<g transform="matrix(0.737 0.5 1.047 -0.476 200 119.5)"><rect x="-70" y="-52" width="140" height="104" rx="4" fill="#b02508" stroke="none" stroke-width="0"/></g>
+<g transform="matrix(0.737 0.5 1.047 -0.476 200 117.5)"><rect x="-70" y="-52" width="140" height="104" rx="4" fill="url(#tangerine)" stroke="#ffb38a" stroke-width="0.55"/></g>
+<g transform="matrix(0.88 -0.19 0.845 0.73 200 108)"><rect x="-70" y="-52" width="140" height="104" rx="4" fill="url(#ink)" stroke="#bcb7b2" stroke-width="0.75"/></g>
+<g transform="matrix(0.92 -0.1725 0.7825 0.73875 200 102.5)"><rect x="-70" y="-52" width="140" height="104" rx="4" fill="url(#ink)" stroke="#bcb7b2" stroke-width="0.75"/></g>
+<g transform="matrix(0.96 -0.155 0.72 0.7474999999999999 200 97)"><rect x="-70" y="-52" width="140" height="104" rx="4" fill="url(#ink)" stroke="#bcb7b2" stroke-width="0.75"/></g>
+<g transform="matrix(1 -0.1375 0.6575 0.75625 200 91.5)"><rect x="-70" y="-52" width="140" height="104" rx="4" fill="url(#ink)" stroke="#bcb7b2" stroke-width="0.75"/></g>
+<g transform="matrix(1.04 -0.12 0.595 0.765 200 86)"><rect x="-70" y="-52" width="140" height="104" rx="4" fill="url(#ink)" stroke="#bcb7b2" stroke-width="0.75"/></g>
+<g transform="matrix(1.036 -0.093 0.54 0.73 200 82)"><rect x="-70" y="-52" width="140" height="104" rx="4" fill="url(#leaf)" stroke="#ffffff" stroke-width="0.45"/><rect x="-52" y="-36" width="34" height="5.8" fill="#171719"/><rect x="35" y="-36" width="17" height="5.8" fill="#ff510b"/><rect x="-52" y="-13" width="98" height="1.85" fill="#323236"/><rect x="-52" y="-7.7" width="103" height="1.85" fill="#323236"/><rect x="-52" y="-2.4000000000000004" width="91" height="1.85" fill="#323236"/><rect x="-52" y="2.8999999999999986" width="103" height="1.85" fill="#323236"/><rect x="-52" y="8.2" width="51" height="1.85" fill="#323236"/><rect x="-52" y="18.799999999999997" width="99" height="1.85" fill="#323236"/><rect x="-52" y="24.1" width="85" height="1.85" fill="#323236"/><rect x="-52" y="29.4" width="103" height="1.85" fill="#323236"/><rect x="-52" y="34.699999999999996" width="78" height="1.85" fill="#323236"/></g>
+
+</svg>
