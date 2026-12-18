@@ -75,7 +75,7 @@ h1 { font-size: clamp(26px,2.45vw,32px); line-height: 1.15; font-weight: 740; le
 .location .icon { margin-right: 1px }
 .contacts { display: grid; justify-items: start; margin-top: 27px; gap: 5px }
 .contacts a { display: inline-flex; align-items: center; gap: 12px; min-height: 35px; font-size: 15px; font-weight: 570 }
-.contacts a:hover, .actions a:hover, .actions button:hover, footer a:hover { color: var(--accent) }
+.contacts a:hover, .actions a:hover, .actions button:hover { color: var(--accent) }
 .contacts .icon { width: 18px; height: 18px }
 
 /* Sticky section navigation and theme switch. */
@@ -182,8 +182,8 @@ details:not([open]) .mark .icon:last-child, details[open] .mark .icon:first-chil
 .caption span { grid-column: 1/-1 }
 .detail { margin: 14px 0 0 132px; max-width: 62ch; color: var(--body); font-size: 15px; line-height: 1.62; letter-spacing: -.017em }
 .actions { display: flex; gap: 20px; align-items: center; margin-top: 13px; color: var(--ink); font-size: 14px; font-weight: 570 }
-.actions :is(a,button), footer a { display: inline-flex; align-items: center; gap: 4px; letter-spacing: -.025em }
-.actions .icon, footer .icon { width: 15px; height: 15px; stroke-width: 1.8 }
+.actions :is(a,button) { display: inline-flex; align-items: center; gap: 4px; letter-spacing: -.025em }
+.actions .icon { width: 15px; height: 15px; stroke-width: 1.8 }
 /* Reading column */
 main > section + section { margin-top: clamp(70px, 7.7vw, 105px) }
 h2 { font-size: clamp(26px, 2.2vw, 30px); font-weight: 670; letter-spacing: -.056em; line-height: 1.2; margin-bottom: 24px }
@@ -212,8 +212,8 @@ h2 { font-size: clamp(26px, 2.2vw, 30px); font-weight: 670; letter-spacing: -.05
 .story a:hover, article p a:hover { color: var(--accent); text-decoration-color: currentColor }
 .entry { padding: 25px 0 30px }
 .entry:last-child { padding-bottom: 0 }
-.entry-top, #awards li, footer { display: flex; align-items: baseline; justify-content: space-between; gap: 16px }
-.entry-top span, #awards li span:last-child, footer { color: var(--muted); font-size: 14px; white-space: nowrap; letter-spacing: -.02em }
+.entry-top, #awards li { display: flex; align-items: baseline; justify-content: space-between; gap: 16px }
+.entry-top span, #awards li span:last-child { color: var(--muted); font-size: 14px; white-space: nowrap; letter-spacing: -.02em }
 .entry p:not(.entry-info), .story {
   font-size: 16.5px; color: var(--body); line-height: 1.67; max-width: 65ch;
   letter-spacing: -.02em; text-wrap: pretty;
@@ -223,10 +223,9 @@ h2 { font-size: clamp(26px, 2.2vw, 30px); font-weight: 670; letter-spacing: -.05
 #awards ul { padding: 0; margin-top: 14px; list-style: none }
 #awards li { padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 15px; font-weight: 490; letter-spacing: -.023em }
 #awards li span:last-child { font-weight: 420 }
-#about { min-height: max(0px, 100svh - var(--anchor) - 220px) }
+#about { min-height: calc(100svh - var(--anchor)); padding-bottom: clamp(48px, 7vw, 88px) }
 .story { color: var(--ink); font-size: clamp(17px,1.4vw,19px); max-width: 61ch }
 .story p + p { margin-top: 1em }
-footer { margin: 80px 0 0; padding: 25px 0 46px; border-top: 1px solid var(--line); align-items: center }
 @media (hover:hover) {
   summary:hover :is(.entry-title,strong,.mark) { color: var(--accent) }
 }
@@ -313,7 +312,6 @@ footer { margin: 80px 0 0; padding: 25px 0 46px; border-top: 1px solid var(--lin
   .entry-title, h3 { font-size: 17.5px }
   main > section + section { margin-top: 62px }
   h2 { margin-bottom: 18px }
-  footer { font-size: 13px; margin-top: 56px; padding-bottom: 32px }
 }
 @media (max-width:450px) {
   .profile { grid-template-columns: 60px 1fr auto }
@@ -327,7 +325,6 @@ footer { margin: 80px 0 0; padding: 25px 0 46px; border-top: 1px solid var(--lin
   h1 { font-size: 20px }
   .contacts a { font-size: 12px }
   .contacts .icon { width: 14px; height: 14px }
-  footer { font-size: 11px }
   .project summary { grid-template-columns: 52px 1fr }
 }
 @media print {
