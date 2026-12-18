@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 264" fill="none">
+  <style>
+    #start { stop-color: #f2eaff }
+    #end { stop-color: #d0bef9 }
+    @media (prefers-color-scheme: dark) {
+      #start { stop-color: #453467 }
+      #end { stop-color: #2c234a }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1"><stop id="start"/><stop id="end" offset="1"/></linearGradient>
+    <linearGradient id="hull" x2=".8" y2="1"><stop stop-color="#f6f0ff"/><stop offset=".45" stop-color="#baa2fc"/><stop offset="1" stop-color="#8058ee"/></linearGradient>
+    <linearGradient id="rim" x2=".85" y2=".6"><stop stop-color="#ab85ff"/><stop offset=".46" stop-color="#7141db"/><stop offset="1" stop-color="#381199"/></linearGradient>
+    <linearGradient id="side" x2="1" y2=".25"><stop stop-color="#6235c3"/><stop offset="1" stop-color="#250c77"/></linearGradient>
+    <linearGradient id="parcel" x2=".45" y2="1"><stop stop-color="#ffdf98"/><stop offset="1" stop-color="#ff9543"/></linearGradient>
+    <g id="rotor">
+      <ellipse rx="39" ry="16.5" fill="#b498ff" fill-opacity=".32" stroke="#fff" stroke-opacity=".85" stroke-width="1.5"/>
+      <ellipse rx="35.5" ry="14" stroke="#fcf9ff" stroke-opacity=".5"/>
+      <path d="M-10 0h20v12a10 4.5 0 0 1-20 0Z" fill="url(#side)"/>
+      <ellipse rx="10" ry="4.5" fill="#d7c4ff"/>
+      <path d="M-1 1Q-28 13-32 6Q-34 2 0-2Q28-13 32-6Q34-2 0 2Z" fill="#371281"/>
+      <path d="M-1-1Q-28 11-32 4Q-34 0 0-4Q28-15 32-8Q34-4 0 0Z" fill="url(#rim)"/>
+      <ellipse cy="-2" rx="6.5" ry="3.8" fill="#f1eaff"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h400v264H0z"/>
+  <g transform="translate(0 4)">
+    <!-- Suspended parcel -->
+    <path d="m171 109-9 57m67-57 9 57" stroke="#391973" stroke-width="4" stroke-linecap="round"/>
+    <path d="m156 163 44-23 44 23-44 24Z" fill="#ffe5ae"/>
+    <path d="m156 163 44 24v46l-44-25Z" fill="url(#parcel)"/>
+    <path d="m200 187 44-24v45l-44 25Z" fill="#de5c22"/>
+    <path d="m217 149-44 23 10 6 44-24Z" fill="#ffa253"/>
+    <path d="M173 172v19l10 6v-19Z" fill="#ef6e29"/>
+    <path d="m222 184 15-8v10l-15 8Z" fill="#fff0ca"/>
+    <!-- Frame and rear propellers -->
+    <path d="m119 78 162 50m-27-65-108 80" stroke="#391679" stroke-width="15" stroke-linecap="round"/>
+    <path d="m119 72 162 50m-27-65-108 80" stroke="url(#hull)" stroke-width="13" stroke-linecap="round"/>
+    <use href="#rotor" x="119" y="63"/>
+    <use href="#rotor" x="254" y="48"/>
+    <!-- Beveled body and forward camera -->
+    <path d="M149 88h102v19q0 6-9 11l-29 16q-9 5-22 0l-34-16q-8-4-8-10Z" fill="url(#side)"/>
+    <path d="m149 88 54 24v24q-6 1-12-2l-34-16q-8-4-8-10Z" fill="url(#rim)"/>
+    <path d="m155 82 30-17q12-6 24-1l35 16q14 7 0 15l-31 17q-10 6-22 0l-35-16q-14-7-1-14Z" fill="url(#hull)" stroke="#efeaff" stroke-width="1.7"/>
+    <path d="m180 81 12-7q5-3 11-1l13 6q6 3 0 6l-12 7q-5 3-10 1l-14-6q-5-3 0-6Z" fill="#7950db"/>
+    <path d="m214 119 21-12v9l-21 12Z" fill="#271452"/>
+    <ellipse cx="226" cy="117" rx="5" ry="5.5" fill="#82efff"/>
+    <path d="m165 96 10 4-24 37-12-3Z" fill="url(#rim)"/>
+    <path d="m236 93 48 24-10 9-45-27Z" fill="url(#rim)"/>
+    <use href="#rotor" x="146" y="128"/>
+    <use href="#rotor" x="281" y="113"/>
+  </g>
+</svg>
